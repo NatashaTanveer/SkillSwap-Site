@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Browse Swaps — SkillSwap</title>
+<meta name="description" content="Browse open skill swaps on campus, filtered by category.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="nav-mark">Skill<span class="dot">.</span><span class="dot2">Swap</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="how-it-works.html">How it Works</a></li>
+      <li><a href="browse.html" class="active">Browse</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li class="nav-cta-mobile"><a href="contact.html" class="btn btn-teach">Post a swap</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Post a swap</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="wrap">
+    <span class="eyebrow">Open swaps</span>
+    <h1 style="margin-top:16px;">See what people are teaching and learning.</h1>
+    <p>Filter by category to find a trade that fits, or scroll through everything that's open right now.</p>
+  </div>
+</header>
+
+<section style="padding-bottom:40px;">
+  <div class="wrap">
+    <div class="chip-row">
+      <button class="chip is-active" data-filter="all">All</button>
+      <button class="chip" data-filter="design">Design</button>
+      <button class="chip" data-filter="code">Code</button>
+      <button class="chip" data-filter="music">Music</button>
+      <button class="chip" data-filter="languages">Languages</button>
+      <button class="chip" data-filter="fitness">Fitness</button>
+      <button class="chip" data-filter="writing">Writing</button>
+      <button class="chip" data-filter="photography">Photography</button>
+      <button class="chip" data-filter="cooking">Cooking</button>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="card-grid">
+
+      <div class="listing-card" data-category="design">
+        <div class="listing-top"><div class="avatar"></div><div class="listing-name">Ayesha K.</div></div>
+        <div class="listing-swap"><span class="pill teach">Teaches Illustration</span><span class="swap-sep">↔</span><span class="pill learn">Learns Excel</span></div>
+        <p class="blurb">Second-year design student, comfortable with Procreate and basic brand identity work.</p>
+      </div>
+
+      <div class="listing-card" data-category="code">
+        <div class="listing-top"><div class="avatar"></div><div class="listing-name">Bilal R.</div></div>
+        <div class="listing-swap"><span class="pill teach">Teaches Python</span><span class="swap-sep">↔</span><span class="pill learn">Learns Guitar</span></div>
+        <p class="blurb">TA for intro programming. Can take you from zero to comfortable with loops and functions.</p>
+      </div>
+
+      <div class="listing-card" data-category="writing">
+        <div class="listing-top"><div class="avatar"></div><div class="listing-name">Hania S.</div></div>
+        <div class="listing-swap"><span class="pill teach">Teaches Urdu Poetry</span><span class="swap-sep">↔</span><span class="pill learn">Learns Photography</span></div>
+        <p class="blurb">Runs a small poetry blog and wants better photos to go with it.</p>
+      </div>
+
+      <div class="listing-card" data-category="fitness">
+        <div class="listing-top"><div class="avatar"></div><div class="listing-name">Zain M.</div></div>
+        <div class="listing-swap"><span class="pill teach">Teaches Badminton</span><span class="swap-sep">↔</span><span class="pill learn">Learns Video Editing</span></div>
+        <p class="blurb">Plays competitively, happy to coach beginners on footwork and serves.</p>
+      </div>
+
+      <div class="listing-card" data-category="music">
+        <div class="listing-top"><div class="avatar"></div><div class="listing-name">Sara T.</div></div>
+        <div class="listing-swap"><span class="pill teach">Teaches Piano</span><span class="swap-sep">↔</span><span class="pill learn">Learns Spanish</span></div>
+        <p class="blurb">Eight years of lessons, mostly teaches beginners who want to read sheet music.</p>
+      </div>
+
+      <div class="listing-card" data-category="photography">
+        <div class="listing-top"><div class="avatar"></div><div class="listing-name">Omar F.</div></div>
+        <div class="listing-swap"><span class="pill teach">Teaches Photography</span><span class="swap-sep">↔</span><span class="pill learn">Learns Public Speaking</span></div>
+        <p class="blurb">Shoots for the campus paper, can walk you through manual mode and basic editing.</p>
+      </div>
+
+      <div class="listing-card" data-category="cooking">
+        <div class="listing-top"><div class="avatar"></div><div class="listing-name">Mahnoor A.</div></div>
+        <div class="listing-swap"><span class="pill teach">Teaches Home Cooking</span><span class="swap-sep">↔</span><span class="pill learn">Learns UI Design</span></div>
+        <p class="blurb">Grew up cooking for a big family — can teach quick weeknight meals that don't taste like it.</p>
+      </div>
+
+      <div class="listing-card" data-category="languages">
+        <div class="listing-top"><div class="avatar"></div><div class="listing-name">Daniyal H.</div></div>
+        <div class="listing-swap"><span class="pill teach">Teaches French</span><span class="swap-sep">↔</span><span class="pill learn">Learns Chess</span></div>
+        <p class="blurb">Studied abroad for a semester, conversational level and happy to keep it casual.</p>
+      </div>
+
+      <div class="listing-card" data-category="code">
+        <div class="listing-top"><div class="avatar"></div><div class="listing-name">Rida N.</div></div>
+        <div class="listing-swap"><span class="pill teach">Teaches Web Design</span><span class="swap-sep">↔</span><span class="pill learn">Learns Guitar</span></div>
+        <p class="blurb">Built three portfolio sites this semester, comfortable with HTML/CSS and layout basics.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2 class="reveal">Don't see your <span class="accent">trade?</span></h2>
+    <p class="reveal reveal-d1">Post your own listing and let someone come to you instead.</p>
+    <a href="contact.html" class="btn btn-teach reveal reveal-d2">Post a swap</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="footer-mark">Skill<span class="dot">.</span><span class="dot2">Swap</span></div>
+      <p class="tagline">A campus skill exchange. No money, just an even trade.</p>
+    </div>
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>Site</h4>
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How it Works</a>
+        <a href="browse.html">Browse</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    Built as a coursework mini project — SkillSwap, 2026.
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
